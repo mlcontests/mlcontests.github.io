@@ -8140,6 +8140,22 @@
       "sponsor": "GARC (Generalist Agent Research Collective)",
       "conference": null,
       "conference-year": null
+    },
+    {
+      "name": "PetFinder.my - AI Fur Good",
+      "url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good?ref=mlcontests",
+      "tags": [
+        "animals",
+        "crowdfunding"
+      ],
+      "launched": "15 Dec 2026",
+      "registration-deadline": null,
+      "deadline": "28 Feb 2027",
+      "prize": "$50,000",
+      "platform": "Kaggle",
+      "sponsor": "PetFinder.my",
+      "conference": null,
+      "conference-year": null
     }
   ]
 }

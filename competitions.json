@@ -8142,11 +8142,11 @@
       "conference-year": null
     },
     {
-      "name": "PetFinder.my - AI Fur Good",
+      "name": "Build a Fundraising System for Pet Shelters",
       "url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good?ref=mlcontests",
       "tags": [
-        "animals",
-        "crowdfunding"
+        "hackathon",
+        "subjective"
       ],
       "launched": "15 Dec 2026",
       "registration-deadline": null,
@@ -8156,6 +8156,51 @@
       "sponsor": "PetFinder.my",
       "conference": null,
       "conference-year": null
+    },
+    {
+      "name": "Red-Team AI Agents Into Breaking Their Rules",
+      "url": "https://compete.parsewave.ai/starlight-arena/?ref=mlcontests",
+      "tags": [
+        "security",
+        "safety",
+        "llm",
+        "agents",
+        "measurable",
+        "multiple"
+      ],
+      "launched": "24 Nov 2026",
+      "registration-deadline": null,
+      "deadline": "13 Dec 2026",
+      "added": "28 Nov 2026",
+      "prize": "$50,000",
+      "platform": "Independent",
+      "sponsor": "Parsewave",
+      "conference": null,
+      "conference-year": null
+    },
+    {
+      "name": "MYOCARDIA: Segment Myocarditis Lesions in Cardiac MRI",
+      "url": "https://www.aphp-data-challenges.org/en/myocardia/?ref=mlcontests",
+      "tags": [
+        "medical",
+        "cardiology",
+        "vision",
+        "segmentation",
+        "supervised",
+        "measurable"
+      ],
+      "launched": "11 Jan 2027",
+      "registration-deadline": "31 Mar 2027",
+      "deadline": "31 Mar 2027",
+      "added": "4 Dec 2026",
+      "prize": "$27,000",
+      "platform": "Independent",
+      "sponsor": "MIRACL.ai (AP-HP), Health Data Hub",
+      "conference": null,
+      "conference-year": null,
+      "additional-urls": [],
+      "note": "Organised by MIRACL.ai, the cardiovascular imaging research platform of AP-HP (Greater Paris University Hospitals), with the French Health Data Hub. Prize pool of EUR 25,000 (12,000 / 8,000 / 5,000). Teams of 1 to 5."
+
     }
   ]
 }

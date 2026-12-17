@@ -8142,6 +8142,22 @@
       "conference-year": null
     },
     {
+      "name": "Build a Fundraising System for Pet Shelters",
+      "url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good?ref=mlcontests",
+      "tags": [
+        "hackathon",
+        "subjective"
+      ],
+      "launched": "15 Dec 2026",
+      "registration-deadline": null,
+      "deadline": "28 Feb 2027",
+      "prize": "$50,000",
+      "platform": "Kaggle",
+      "sponsor": "PetFinder.my",
+      "conference": null,
+      "conference-year": null
+    },
+    {
       "name": "Red-Team AI Agents Into Breaking Their Rules",
       "url": "https://compete.parsewave.ai/starlight-arena/?ref=mlcontests",
       "tags": [
@@ -8184,6 +8200,7 @@
       "conference-year": null,
       "additional-urls": [],
       "note": "Organised by MIRACL.ai, the cardiovascular imaging research platform of AP-HP (Greater Paris University Hospitals), with the French Health Data Hub. Prize pool of EUR 25,000 (12,000 / 8,000 / 5,000). Teams of 1 to 5."
+
     }
   ]
 }

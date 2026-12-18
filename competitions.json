@@ -8202,14 +8202,13 @@
       "note": "Organised by MIRACL.ai, the cardiovascular imaging research platform of AP-HP (Greater Paris University Hospitals), with the French Health Data Hub. Prize pool of EUR 25,000 (12,000 / 8,000 / 5,000). Teams of 1 to 5."
     },
     {
-      "name": "Novartis - Breast Cancer Progression Prediction",
+      "name": "Predict Cancer Risk from Clinical and Biomarker Factors",
       "url": "https://www.kaggle.com/competitions/novartis-breastcancer?ref=mlcontests",
       "tags": [
         "healthcare",
         "medicine",
         "tabular",
-        "cancer",
-        "custom metric"
+        "measurable"
       ],
       "launched": "17 Dec 2026",
       "registration-deadline": "11 Mar 2027",

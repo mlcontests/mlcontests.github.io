@@ -8218,6 +8218,31 @@
       "sponsor": "Novartis ",
       "conference": null,
       "conference-year": null
+    },
+    {
+      "name": "Impute Missing Measurements Under Unequal Missingness",
+      "url": "https://www.kaggle.com/competitions/missing-by-design-impute-the-missing-measurement?ref=mlcontests",
+      "tags": [
+        "tabular",
+        "regression",
+        "supervised",
+        "measurable",
+        "fairness",
+        "simulation"
+      ],
+      "launched": "30 Dec 2026",
+      "registration-deadline": null,
+      "deadline": "28 Feb 2027",
+      "added": "30 Dec 2026",
+      "prize": "$1,000",
+      "platform": "Kaggle",
+      "sponsor": "Nozomu Kubota",
+      "conference": null,
+      "conference-year": null,
+      "additional-urls": [
+        "https://github.com/nozomugit/missing-by-design"
+      ],
+      "note": "Free-entry community challenge. Predict masked numerical measurements under group-dependent missingness; the synthetic groups receive equal weight in evaluation."
     }
   ]
 }
